@@ -1,0 +1,3 @@
+node_modules/
+*.bsp
+.DS_Store
