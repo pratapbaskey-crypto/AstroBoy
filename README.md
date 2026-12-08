@@ -2,6 +2,25 @@
 
 An original Vedic astrology (Jyotish) app for web, Android and iOS.
 
+## App (`apps/app`)
+
+Expo (React Native) app for web, Android and iOS, with Expo Router. Its API routes (`src/app/api`) run the engine on the server, so the ephemeris file never ships inside the app.
+
+- **New kundli**: name, date, 24-hour time, and birth place with search, or coordinates and time zone entered by hand.
+- **Charts**: North or South Indian style, Rasi (D1) beside any divisional chart from D2 to D60.
+- **Planets**: sign, degree, nakshatra, pada, nakshatra lord, house, retrograde and combust.
+- **Dasha**: Vimshottari mahadasha, antardasha and pratyantar, with the running period highlighted.
+- **Panchang** at birth, with sunrise and ayanamsa.
+
+```sh
+npm install
+./scripts/fetch-ephemeris.sh
+cd apps/app
+EPHEMERIS_PATH=../../data/de440s.bsp npx expo start --web
+```
+
+The place list (about 7,300 cities worldwide) comes from the `city-timezones` package. It will be replaced with the larger GeoNames list.
+
 ## Calculation engine (`packages/engine`)
 
 Pure TypeScript, no native code, runs in Node, browsers and React Native.

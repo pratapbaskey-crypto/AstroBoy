@@ -1,4 +1,4 @@
-import type { Graha } from "./names.js";
+import type { Graha } from "./names";
 
 export const VIMSHOTTARI_ORDER: readonly Graha[] = ["Ketu", "Venus", "Sun", "Moon", "Mars", "Rahu", "Jupiter", "Saturn", "Mercury"];
 export const VIMSHOTTARI_YEARS: Record<Graha, number> = {

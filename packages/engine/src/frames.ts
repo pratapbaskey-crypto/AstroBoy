@@ -1,6 +1,6 @@
-import { ASEC, type Mat3, mul, rotX, rotZ, normTau, TAU } from "./math.js";
-import { NUT_ARGS, NUT_LON, NUT_OBL } from "./data/nutation2000b.js";
-import { J2000 } from "./time.js";
+import { ASEC, type Mat3, mul, rotX, rotZ, normTau, TAU } from "./math";
+import { NUT_ARGS, NUT_LON, NUT_OBL } from "./data/nutation2000b";
+import { J2000 } from "./time";
 
 /** Nutation in longitude and obliquity (radians), IAU 2000B model. t = TT centuries. */
 export function nutation(t: number): { dpsi: number; deps: number } {

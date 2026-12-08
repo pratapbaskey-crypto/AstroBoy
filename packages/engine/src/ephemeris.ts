@@ -1,7 +1,7 @@
-import { type Vec3, add, sub, scale, norm, dot, apply, norm360 } from "./math.js";
-import { SpkFile, NAIF } from "./spk.js";
-import { frames, type FrameSet } from "./frames.js";
-import { centuriesTT, tdbMinusTT, SECONDS_PER_DAY } from "./time.js";
+import { type Vec3, add, sub, scale, norm, dot, apply, norm360 } from "./math";
+import { SpkFile, NAIF } from "./spk";
+import { frames, type FrameSet } from "./frames";
+import { centuriesTT, tdbMinusTT, SECONDS_PER_DAY } from "./time";
 
 export type Body = "Sun" | "Moon" | "Mercury" | "Venus" | "Mars" | "Jupiter" | "Saturn" | "Uranus" | "Neptune" | "Pluto";
 

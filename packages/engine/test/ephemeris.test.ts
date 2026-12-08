@@ -1,9 +1,9 @@
 import { describe, it, expect } from "vitest";
 import { readFileSync, existsSync } from "node:fs";
-import { Ephemeris, meanNode, type Body } from "../src/ephemeris.js";
-import { frames, greenwichApparentSiderealTime } from "../src/frames.js";
-import { centuriesTT, julianDay, deltaT } from "../src/time.js";
-import { angleDiff } from "../src/math.js";
+import { Ephemeris, meanNode, type Body } from "../src/ephemeris";
+import { frames, greenwichApparentSiderealTime } from "../src/frames";
+import { centuriesTT, julianDay, deltaT } from "../src/time";
+import { angleDiff } from "../src/math";
 import fixtures from "./fixtures/skyfield-de421.json" with { type: "json" };
 
 const DE_FILE = process.env.DE_FILE ?? "";

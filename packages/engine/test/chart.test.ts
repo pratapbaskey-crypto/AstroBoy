@@ -1,9 +1,9 @@
 import { describe, it, expect } from "vitest";
 import { readFileSync, existsSync } from "node:fs";
-import { Ephemeris } from "../src/ephemeris.js";
-import { computeChart, divisionalChart } from "../src/chart.js";
-import { angleDiff } from "../src/math.js";
-import { julianDay } from "../src/time.js";
+import { Ephemeris } from "../src/ephemeris";
+import { computeChart, divisionalChart } from "../src/chart";
+import { angleDiff } from "../src/math";
+import { julianDay } from "../src/time";
 import se from "./fixtures/se-lahiri.json" with { type: "json" };
 
 const DE_FILE = process.env.DE_FILE ?? "";
