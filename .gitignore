@@ -1,3 +1,7 @@
 node_modules/
 *.bsp
 .DS_Store
+.expo/
+dist/
+data/
+expo-env.d.ts

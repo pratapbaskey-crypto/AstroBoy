@@ -1,4 +1,4 @@
-import { centuriesTT } from "./time.js";
+import { centuriesTT } from "./time";
 
 export type AyanamsaName = "Lahiri";
 

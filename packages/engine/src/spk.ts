@@ -1,5 +1,5 @@
-import type { Vec3 } from "./math.js";
-import { J2000, SECONDS_PER_DAY } from "./time.js";
+import type { Vec3 } from "./math";
+import { J2000, SECONDS_PER_DAY } from "./time";
 
 /** NAIF ids used in the JPL planetary ephemerides (DE4xx). */
 export const NAIF = {

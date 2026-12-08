@@ -1,9 +1,9 @@
 import { describe, it, expect } from "vitest";
-import { vargaSign } from "../src/vargas.js";
-import { vimshottari, runningDasha } from "../src/dasha.js";
-import { panchang, karanaName } from "../src/panchang.js";
-import { localToJulianDayUT, utcOffsetMinutes } from "../src/zone.js";
-import { julianDay } from "../src/time.js";
+import { vargaSign } from "../src/vargas";
+import { vimshottari, runningDasha } from "../src/dasha";
+import { panchang, karanaName } from "../src/panchang";
+import { localToJulianDayUT, utcOffsetMinutes } from "../src/zone";
+import { julianDay } from "../src/time";
 
 describe("divisional charts", () => {
   it("navamsa starts from Aries, Capricorn, Libra, Cancer by element", () => {

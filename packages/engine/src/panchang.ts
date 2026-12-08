@@ -1,5 +1,5 @@
-import { norm360 } from "./math.js";
-import { TITHIS, YOGAS, MOVABLE_KARANAS, NAKSHATRAS, VARAS } from "./names.js";
+import { norm360 } from "./math";
+import { TITHIS, YOGAS, MOVABLE_KARANAS, NAKSHATRAS, VARAS } from "./names";
 
 export interface Panchang {
   tithi: { number: number; name: string; paksha: "Shukla" | "Krishna"; fractionLeft: number };

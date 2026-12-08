@@ -1,4 +1,4 @@
-import { norm360 } from "./math.js";
+import { norm360 } from "./math";
 
 /** Divisional charts supported, by division number. */
 export const VARGAS = [1, 2, 3, 4, 7, 9, 10, 12, 16, 20, 24, 27, 30, 40, 45, 60] as const;

@@ -1,4 +1,4 @@
-import { julianDay } from "./time.js";
+import { julianDay } from "./time";
 
 /**
  * UTC offset (minutes) of an IANA time zone at a given UTC instant, using

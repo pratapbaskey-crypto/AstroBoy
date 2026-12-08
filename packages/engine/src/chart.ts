@@ -1,12 +1,12 @@
-import { DEG, norm360, angleDiff, apply, rotX, type Vec3 } from "./math.js";
-import { Ephemeris, meanNode, type Body } from "./ephemeris.js";
-import { frames, greenwichApparentSiderealTime, type FrameSet } from "./frames.js";
-import { ayanamsa as lahiri } from "./ayanamsa.js";
-import { centuriesTT, ttFromUT } from "./time.js";
-import { GRAHAS, NAKSHATRAS, SIGNS, SIGN_LORDS, type Graha } from "./names.js";
-import { vargaSign, type Varga } from "./vargas.js";
-import { vimshottari, type DashaPeriod, type DashaOptions } from "./dasha.js";
-import { panchang, type Panchang } from "./panchang.js";
+import { DEG, norm360, angleDiff, apply, rotX, type Vec3 } from "./math";
+import { Ephemeris, meanNode, type Body } from "./ephemeris";
+import { frames, greenwichApparentSiderealTime, type FrameSet } from "./frames";
+import { ayanamsa as lahiri } from "./ayanamsa";
+import { centuriesTT, ttFromUT } from "./time";
+import { GRAHAS, NAKSHATRAS, SIGNS, SIGN_LORDS, type Graha } from "./names";
+import { vargaSign, type Varga } from "./vargas";
+import { vimshottari, type DashaPeriod, type DashaOptions } from "./dasha";
+import { panchang, type Panchang } from "./panchang";
 
 export interface BirthInput {
   /** Birth moment as a UT Julian Day (see localToJulianDayUT). */
